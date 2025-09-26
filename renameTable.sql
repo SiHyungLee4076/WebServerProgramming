@@ -1,0 +1,1 @@
+RENAME TABLE Member TO Student;
